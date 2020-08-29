@@ -1,13 +1,13 @@
 # Requirements
 
-1. User that create the poll can set their own date range for the poll.
+1. Poll creator can set their own date range for the poll.
 
-2. User can submit a choice on poll items.
+2. Web visitor can submit a choice on poll items.
 
-3. User can modify thier choice anytime during the polling period.
+3. Web visitor can modify thier choice anytime during the polling period.
 
-4. Every user can view the result of the poll.
+4. Every web visitor can view the result of the poll.
 
-5. User can't view the poll before the poll is open.
+5. Web visitor can't view the poll before the poll is open.
 
-6. User can only vote during the polling period of that poll.
+6. Web visitor can only vote during the polling period of that poll.
