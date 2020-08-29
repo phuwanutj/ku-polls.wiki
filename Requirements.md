@@ -8,6 +8,6 @@
 
 4. Every user can view the result of the poll.
 
-5. User can't view the poll before the polling period.
+5. User can't view the poll before the poll is open.
 
 6. User can only vote during the polling period of that poll.
