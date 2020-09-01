@@ -12,3 +12,6 @@ Create a usable poll web application with 2 interesting question.
 2. Each vote is count correctly. 
 3. Pass all unit test.
 4. Web home page show all available poll.
+
+## Retrospective
+TBA
