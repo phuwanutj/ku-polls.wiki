@@ -14,4 +14,5 @@ Create a usable poll web application with 2 interesting question.
 4. Web home page show all available poll.
 
 ## Retrospective
-TBA
+1. I learned how to create databases for web application.
+2. I learned how to change text's color and change the background's image using a stylesheet.
